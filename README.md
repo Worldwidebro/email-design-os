@@ -1,0 +1,110 @@
+# Email Design OS
+
+Complete operating system for email marketing, design, and automation across 712 ventures.
+
+**Status:** MVP Phase 1 (Design system foundation)  
+**Owner:** Worldwidebro Holdings  
+**Integration:** IZA OS + Supabase + n8n + Resend + Stripe
+
+## What It Is
+
+A unified email operating system covering:
+- 29-layer email design information architecture
+- Reusable component library (15 core components)
+- Multi-venture design system (brand tokens, templates, typography)
+- Campaign management (audience, personalization, A/B testing)
+- Compliance automation (CAN-SPAM, GDPR, CASL, CCPA)
+- Analytics & attribution (open rates, click tracking, revenue)
+- AI-assisted generation (subject lines, copy, recommendations)
+
+## Quick Start
+
+```bash
+# Clone locally
+git clone https://github.com/worldwidebro/email-design-os.git
+cd email-design-os
+
+# View design system
+cat docs/DESIGN_SYSTEM.md
+
+# Use templates
+cp templates/welcome.html templates/my-campaign.html
+
+# Deploy via n8n or Resend
+npm run send --campaign=my-campaign --audience=segment
+```
+
+## Architecture
+
+```
+email-design-os/
+├── 01-campaign-info/
+├── 02-brand-identity/
+├── 03-audience/
+├── 04-personalization/
+├── 05-content/
+├── 06-layout/
+├── 07-components/
+├── 08-typography/
+├── 09-colors/
+├── 10-images/
+├── 11-video-gif/
+├── 12-buttons-ctas/
+├── 13-product-blocks/
+├── 14-social-proof/
+├── 15-footer/
+├── 16-compliance/
+├── 17-tracking/
+├── 18-deliverability/
+├── 19-accessibility/
+├── 20-mobile-optimization/
+├── 21-dynamic-content/
+├── 22-ab-testing/
+├── 23-analytics/
+├── 24-templates/
+├── 25-design-tokens/
+├── 26-ai/
+├── 27-integrations/
+├── 28-assets/
+├── 29-settings/
+├── docs/
+├── scripts/
+└── .env.example
+```
+
+## Supported Integrations
+
+- **ESPs:** Resend (primary), Mailchimp, Klaviyo, Customer.io
+- **CRM:** Supabase (ventures, contacts, leads)
+- **Analytics:** Supabase event tracking
+- **Commerce:** Stripe, WooCommerce
+- **Automation:** n8n workflows, Zapier
+- **Observability:** Langfuse
+
+## Key Features
+
+✅ Multi-venture support  
+✅ 24 pre-built templates  
+✅ Component library (15 reusable blocks)  
+✅ Design tokens  
+✅ Personalization  
+✅ Dynamic content  
+✅ A/B testing  
+✅ Compliance automation  
+✅ Accessibility  
+✅ Mobile optimization  
+✅ Analytics  
+✅ AI assistance
+
+## Wired into IZA OS
+
+Integrates with:
+- Supabase tables: ventures, venture_leads, venture_campaigns, venture_emails
+- Neo4j: venture→template relationships
+- Qdrant: email template semantic search
+- n8n: automated workflows
+- Langfuse: cost & performance tracking
+
+---
+
+Owner: Worldwidebro Holdings
