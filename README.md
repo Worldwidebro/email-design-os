@@ -133,12 +133,12 @@ This repository is a proposed provider in the Worldwidebro ecosystem. Confirm th
 
 ## Portfolio handoffs
 
-Use an approved template version and sender identity. Suppress opted-out recipients and correlate delivery events by message ID.
+The proposed customer support bot is archived. Route replies to human review until a replacement is verified. Use an approved template version and sender identity. Suppress opted-out recipients and correlate delivery events by message ID.
 
 | Route | What changes hands | Status |
 | --- | --- | --- |
 | Receive from Campaign team | campaign brief and audience permissions reference | Proposed |
-| Send to Customer support | approved reply template version | Proposed |
+| Send to Customer support | approved reply template version | Hold |
 | Receive from Contact center | permitted follow-up request with template ID | Proposed |
 | Send to Portfolio reporting | delivery or bounce receipt for campaign owner | Proposed |
 
