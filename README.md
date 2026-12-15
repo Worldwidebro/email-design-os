@@ -130,3 +130,16 @@ This repository is a proposed provider in the Worldwidebro ecosystem. Confirm th
 - **Evidence:** Record source, revision, operating status and validated results in [[companybrain]]. Use [[SSOT]] for canonical authority and [[IzaOs]] for approved execution.
 
 [Repository service candidates](https://github.com/Worldwidebro/SSOT/blob/main/registries/repository-service-candidates.json) · [Identity](https://github.com/Worldwidebro/IDCrosslink) · [Connections](https://github.com/Worldwidebro/connections) · [Maps](https://github.com/Worldwidebro/maps) · [CompanyBrain](https://github.com/Worldwidebro/companybrain)
+
+## Portfolio handoffs
+
+Use an approved template version and sender identity. Suppress opted-out recipients and correlate delivery events by message ID.
+
+| Route | What changes hands | Status |
+| --- | --- | --- |
+| Receive from Campaign team | campaign brief and audience permissions reference | Proposed |
+| Send to Customer support | approved reply template version | Proposed |
+| Receive from Contact center | permitted follow-up request with template ID | Proposed |
+| Send to Portfolio reporting | delivery or bounce receipt for campaign owner | Proposed |
+
+**Verification gap.** Each row describes a separate candidate exchange. Before enabling it, confirm the owner and interface, then trace a synthetic work ID through both sides. Require one matching receipt on replay. If the receipt is missing, mark the task blocked and return it to the sender for review. Keep private payloads out of Git.
