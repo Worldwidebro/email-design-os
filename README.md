@@ -1,4 +1,12 @@
-# Email Design OS
+# Worldwidebro Email OS
+
+Enterprise email lifecycle operating system. Repository slug retained for compatibility. Existing design foundation is preserved below; integration claims require runtime verification.
+
+Email OS owns template selection, rendering, CTA validation, communication policy, delivery intent and outcome correlation. Funnel owns stage; clients owns identity and consent; playbooks owns procedures; SMTP owns transport; TaskEngine and ScheduleOS own execution and timing. Live sending is disabled by default.
+
+See [operating architecture](docs/EMAIL-OS-OPERATING-MODEL.md), [pilot registry](registries/email-os-pilot.json), and [offline policy engine](email_os/policy.py).
+
+## Existing design foundation
 
 Complete operating system for email marketing, design, and automation across 712 ventures.
 
@@ -31,7 +39,7 @@ cat docs/DESIGN_SYSTEM.md
 cp templates/welcome.html templates/my-campaign.html
 
 # Deploy via n8n or Resend
-npm run send --campaign=my-campaign --audience=segment
+# Live sending requires separate authorization and verified provider configuration.
 ```
 
 ## Architecture
