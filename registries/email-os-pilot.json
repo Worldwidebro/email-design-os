@@ -1,0 +1,203 @@
+{
+  "status": "draft",
+  "live_send": false,
+  "templates": [
+    {
+      "id": "acquisition.intro",
+      "status": "draft"
+    },
+    {
+      "id": "acquisition.lead-magnet",
+      "status": "draft"
+    },
+    {
+      "id": "acquisition.promotion",
+      "status": "draft"
+    },
+    {
+      "id": "acquisition.education",
+      "status": "draft"
+    },
+    {
+      "id": "acquisition.newsletter",
+      "status": "draft"
+    },
+    {
+      "id": "lead.confirmation",
+      "status": "draft"
+    },
+    {
+      "id": "lead.qualification",
+      "status": "draft"
+    },
+    {
+      "id": "lead.incomplete-form",
+      "status": "draft"
+    },
+    {
+      "id": "lead.follow-up",
+      "status": "draft"
+    },
+    {
+      "id": "lead.missed-call",
+      "status": "draft"
+    },
+    {
+      "id": "sales.consultation",
+      "status": "draft"
+    },
+    {
+      "id": "sales.estimate",
+      "status": "draft"
+    },
+    {
+      "id": "sales.proposal",
+      "status": "draft"
+    },
+    {
+      "id": "sales.objection",
+      "status": "draft"
+    },
+    {
+      "id": "sales.closing",
+      "status": "draft"
+    },
+    {
+      "id": "booking.invitation",
+      "status": "draft"
+    },
+    {
+      "id": "booking.confirmation",
+      "status": "draft"
+    },
+    {
+      "id": "booking.reminder",
+      "status": "draft"
+    },
+    {
+      "id": "booking.reschedule",
+      "status": "draft"
+    },
+    {
+      "id": "booking.no-show",
+      "status": "draft"
+    },
+    {
+      "id": "agreements.request",
+      "status": "draft"
+    },
+    {
+      "id": "agreements.signature-reminder",
+      "status": "draft"
+    },
+    {
+      "id": "agreements.signed",
+      "status": "draft"
+    },
+    {
+      "id": "agreements.document-request",
+      "status": "draft"
+    },
+    {
+      "id": "agreements.expiration",
+      "status": "draft"
+    },
+    {
+      "id": "payments.deposit",
+      "status": "draft"
+    },
+    {
+      "id": "payments.invoice",
+      "status": "draft"
+    },
+    {
+      "id": "payments.receipt",
+      "status": "draft"
+    },
+    {
+      "id": "payments.failed-payment",
+      "status": "draft"
+    },
+    {
+      "id": "payments.overdue",
+      "status": "draft"
+    },
+    {
+      "id": "experience.welcome",
+      "status": "draft"
+    },
+    {
+      "id": "experience.onboarding",
+      "status": "draft"
+    },
+    {
+      "id": "experience.progress",
+      "status": "draft"
+    },
+    {
+      "id": "experience.completion",
+      "status": "draft"
+    },
+    {
+      "id": "experience.support",
+      "status": "draft"
+    },
+    {
+      "id": "retention.renewal",
+      "status": "draft"
+    },
+    {
+      "id": "retention.upsell",
+      "status": "draft"
+    },
+    {
+      "id": "retention.cross-sell",
+      "status": "draft"
+    },
+    {
+      "id": "retention.referral",
+      "status": "draft"
+    },
+    {
+      "id": "retention.reactivation",
+      "status": "draft"
+    }
+  ],
+  "ventures": [
+    {
+      "id": "CON-001",
+      "name": "AceBuildsConstruction",
+      "cta_label": "Request estimate",
+      "cta_url": null,
+      "approved": false
+    },
+    {
+      "id": "RE-001",
+      "name": "Worldwidebro Real Estate",
+      "cta_label": "Book consultation",
+      "cta_url": null,
+      "approved": false
+    },
+    {
+      "id": "OPS-001",
+      "name": "WorldwidebroStaffing",
+      "cta_label": "Request staffing",
+      "cta_url": null,
+      "approved": false
+    },
+    {
+      "id": "LT-011",
+      "name": "WorldwideDispatchSoftware",
+      "cta_label": "Schedule demo",
+      "cta_url": null,
+      "approved": false
+    },
+    {
+      "id": "CC-001",
+      "name": "WorldwidebroCallCenter",
+      "cta_label": "Book discovery call",
+      "cta_url": null,
+      "approved": false
+    }
+  ]
+}
