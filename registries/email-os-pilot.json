@@ -169,35 +169,90 @@
       "name": "AceBuildsConstruction",
       "cta_label": "Request estimate",
       "cta_url": null,
-      "approved": false
+      "approved": false,
+      "template_path": "24-templates/pilots/acebuilds-estimate.html",
+      "brand": {
+        "primary": "#14202b",
+        "accent": "#f5b544",
+        "direction_status": "user-endorsed concept; production assets unverified"
+      },
+      "hero": {
+        "brief": "Residential construction and architectural plans",
+        "url": null,
+        "rights_verified": false
+      }
     },
     {
       "id": "RE-001",
       "name": "Worldwidebro Real Estate",
       "cta_label": "Book consultation",
       "cta_url": null,
-      "approved": false
+      "approved": false,
+      "template_path": "24-templates/pilots/real-estate.html",
+      "brand": {
+        "primary": "#17372e",
+        "accent": "#d8b878",
+        "direction_status": "user-endorsed concept; production assets unverified"
+      },
+      "hero": {
+        "brief": "Premium residential property",
+        "url": null,
+        "rights_verified": false
+      }
     },
     {
       "id": "OPS-001",
       "name": "WorldwidebroStaffing",
       "cta_label": "Request staffing",
       "cta_url": null,
-      "approved": false
+      "approved": false,
+      "template_path": "24-templates/pilots/staffing.html",
+      "brand": {
+        "primary": "#163653",
+        "accent": "#7bd5cf",
+        "direction_status": "user-endorsed concept; production assets unverified"
+      },
+      "hero": {
+        "brief": "Professional workforce",
+        "url": null,
+        "rights_verified": false
+      }
     },
     {
       "id": "LT-011",
       "name": "WorldwideDispatchSoftware",
       "cta_label": "Schedule demo",
       "cta_url": null,
-      "approved": false
+      "approved": false,
+      "template_path": "24-templates/pilots/dispatch.html",
+      "brand": {
+        "primary": "#15243e",
+        "accent": "#82c9ff",
+        "direction_status": "user-endorsed concept; production assets unverified"
+      },
+      "hero": {
+        "brief": "Logistics fleet",
+        "url": null,
+        "rights_verified": false
+      }
     },
     {
       "id": "CC-001",
       "name": "WorldwidebroCallCenter",
       "cta_label": "Book discovery call",
       "cta_url": null,
-      "approved": false
+      "approved": false,
+      "template_path": "24-templates/pilots/call-center.html",
+      "brand": {
+        "primary": "#17233d",
+        "accent": "#a9c4ff",
+        "direction_status": "user-endorsed concept; production assets unverified"
+      },
+      "hero": {
+        "brief": "Customer support team",
+        "url": null,
+        "rights_verified": false
+      }
     }
   ]
 }
