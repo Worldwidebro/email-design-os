@@ -143,3 +143,9 @@ The proposed customer support bot is archived. Route replies to human review unt
 | Send to Portfolio reporting | delivery or bounce receipt for campaign owner | Proposed |
 
 **Verification gap.** Each row describes a separate candidate exchange. Before enabling it, confirm the owner and interface, then trace a synthetic work ID through both sides. Require one matching receipt on replay. If the receipt is missing, mark the task blocked and return it to the sender for review. Keep private payloads out of Git.
+
+## CON-001 construction handoffs
+
+ACE-43 proposes a consultation preview linking to /booking/consultation on the ACE site. Verify the destination and suppression state before any delivery.
+
+See the [construction map](https://github.com/Worldwidebro/maps/blob/HEAD/README.md#con-001-construction-handoffs) and [52 relationship records](https://github.com/Worldwidebro/connections/blob/HEAD/registries/CON-001-MAP-032.csv). No live action is authorized by this entry.
